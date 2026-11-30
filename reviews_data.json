@@ -1,5 +1,5 @@
 {
-  "last_updated": "30 Nov 2026 09:14 UTC",
+  "last_updated": "30 Nov 2026 18:14 UTC",
   "properties": [
     {
       "name": "Student Cribs HQ",
@@ -24177,6 +24177,26 @@
       "name": "Cardiff Main",
       "region": "Region 4",
       "reviews": [
+        {
+          "reviewer": "C Percy",
+          "stars": 5,
+          "text": "Had a good experience with student cribs, staff are great and any maintenance gets done well and to a high standard",
+          "date": "30 Nov 2026",
+          "raw_date": "2026-11-30T15:55:34.754754Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Katie Sloper",
+          "stars": 5,
+          "text": "Stunning flats in swansea, great maintenance and friendly staff 👌🏼",
+          "date": "30 Nov 2026",
+          "raw_date": "2026-11-30T15:48:04.666710Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
         {
           "reviewer": "Amy G",
           "stars": 5,
