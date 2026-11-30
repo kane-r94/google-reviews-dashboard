@@ -1,5 +1,5 @@
 {
-  "last_updated": "30 Nov 2026 08:45 UTC",
+  "last_updated": "30 Nov 2026 09:13 UTC",
   "date_range": {
     "start": "2025-05",
     "end": "2026-11"
@@ -1576,8 +1576,8 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 115,
-          "direction_requests": 28,
+          "search_impressions": 89,
+          "direction_requests": 24,
           "calls": 4
         },
         {
@@ -3127,6 +3127,126 @@
           "search_impressions": 598,
           "direction_requests": 123,
           "calls": 1
+        }
+      ]
+    },
+    {
+      "name": "Cardiff Main",
+      "region": "Region 4",
+      "monthly": [
+        {
+          "month": "2025-05",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2025-06",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2025-07",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2025-08",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2025-09",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2025-10",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2025-11",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2025-12",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-01",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-02",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-03",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-04",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-05",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-06",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-07",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-08",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-09",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-10",
+          "search_impressions": 0,
+          "direction_requests": 0,
+          "calls": 0
+        },
+        {
+          "month": "2026-11",
+          "search_impressions": 26,
+          "direction_requests": 3,
+          "calls": 3
         }
       ]
     }

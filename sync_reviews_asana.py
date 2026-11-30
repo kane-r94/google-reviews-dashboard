@@ -279,6 +279,55 @@ def create_task(token: str, task_body: dict) -> str | None:
         return None
 
 
+def draft_response(reviewer: str, stars: int) -> str | None:
+    """Return a pre-filled draft response for 4★/5★ reviews, or None."""
+    first_name = reviewer.split()[0] if reviewer else "there"
+    if stars >= 5:
+        return (
+            f"Thanks for the great review, {first_name}! We're so glad you're enjoying "
+            f"your home in [City]. Our team is always here if you need anything, so don't "
+            f"hesitate to reach out. The Student Cribs Team"
+        )
+    if stars >= 4:
+        return (
+            f"Hi {first_name}, thank you for your review and for choosing Student Cribs. "
+            f"We're glad you've had a positive experience overall. We're always looking to "
+            f"improve, so if there's anything we could have done to make it a 5-star "
+            f"experience, we'd love to hear from you at [email address]. "
+            f"The Student Cribs Team"
+        )
+    return None
+
+
+def create_subtasks(token: str, parent_gid: str, stars: int, reviewer: str = ""):
+    """Create the four standard subtasks for a review task."""
+    draft_name = (
+        "Draft response to review (standard response applies)"
+        if stars >= 4
+        else "Draft response to review"
+    )
+
+    draft_notes = draft_response(reviewer, stars)
+
+    subtasks = [
+        {"name": "Confirm tenant and address"},
+        {"name": draft_name, **({"notes": draft_notes} if draft_notes else {})},
+        {"name": "Approved draft in weekly review"},
+        {"name": "Draft posted"},
+    ]
+
+    for subtask in subtasks:
+        try:
+            asana_post(token, "/tasks", {"data": {
+                **subtask,
+                "parent":    parent_gid,
+                "workspace": WORKSPACE_GID,
+            }})
+        except Exception as e:
+            print(f"    ⚠ Subtask '{subtask['name']}' failed: {e}")
+        time.sleep(0.15)
+
+
 # ─────────────────────────────────────────────
 # GitHub push
 # ─────────────────────────────────────────────
@@ -383,6 +432,7 @@ def main():
             manager = REGIONAL_MANAGERS.get(r["region"], {})
             print(f"  ✓ {star_display(r['stars'])} {r['property']} — {r['reviewer']} "
                   f"→ {manager.get('name', 'Unassigned')}")
+            create_subtasks(asana_token, task_gid, r["stars"], r.get("reviewer", ""))
             created += 1
             time.sleep(0.2)
         else:

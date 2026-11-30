@@ -201,6 +201,13 @@
       "google_location_id": "accounts/107779497168524188597/locations/3567408136405667785",
       "trustpilot_url": "",
       "all_agents_url": ""
+    },
+    {
+      "name": "Cardiff Main",
+      "region": "Region 4",
+      "google_location_id": "accounts/107779497168524188597/locations/15058525833040620360",
+      "trustpilot_url": "",
+      "all_agents_url": ""
     }
   ]
 }
