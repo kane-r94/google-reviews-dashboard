@@ -1,5 +1,5 @@
 {
-  "last_updated": "30 Nov 2026 09:15 UTC",
+  "last_updated": "30 Nov 2026 21:43 UTC",
   "date_range": {
     "start": "2025-05",
     "end": "2026-11"
@@ -119,9 +119,9 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 6176,
+          "search_impressions": 6366,
           "direction_requests": 55,
-          "calls": 26
+          "calls": 31
         }
       ]
     },
@@ -131,9 +131,9 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 274,
+          "search_impressions": 191,
           "direction_requests": 0,
-          "calls": 4
+          "calls": 2
         },
         {
           "month": "2025-06",
@@ -239,7 +239,7 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 5352,
+          "search_impressions": 5461,
           "direction_requests": 0,
           "calls": 44
         }
@@ -251,8 +251,8 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 71,
-          "direction_requests": 17,
+          "search_impressions": 59,
+          "direction_requests": 12,
           "calls": 0
         },
         {
@@ -359,8 +359,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 284,
-          "direction_requests": 149,
+          "search_impressions": 295,
+          "direction_requests": 154,
           "calls": 0
         }
       ]
@@ -479,8 +479,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 563,
-          "direction_requests": 214,
+          "search_impressions": 584,
+          "direction_requests": 225,
           "calls": 3
         }
       ]
@@ -491,9 +491,9 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 148,
-          "direction_requests": 19,
-          "calls": 1
+          "search_impressions": 107,
+          "direction_requests": 13,
+          "calls": 0
         },
         {
           "month": "2025-06",
@@ -599,8 +599,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 5113,
-          "direction_requests": 359,
+          "search_impressions": 5245,
+          "direction_requests": 363,
           "calls": 22
         }
       ]
@@ -719,7 +719,7 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 3010,
+          "search_impressions": 3072,
           "direction_requests": 193,
           "calls": 2
         }
@@ -731,7 +731,7 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 30,
+          "search_impressions": 23,
           "direction_requests": 0,
           "calls": 0
         },
@@ -839,8 +839,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 385,
-          "direction_requests": 84,
+          "search_impressions": 395,
+          "direction_requests": 85,
           "calls": 5
         }
       ]
@@ -959,8 +959,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 488,
-          "direction_requests": 90,
+          "search_impressions": 509,
+          "direction_requests": 92,
           "calls": 0
         }
       ]
@@ -1079,8 +1079,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 397,
-          "direction_requests": 134,
+          "search_impressions": 414,
+          "direction_requests": 140,
           "calls": 1
         }
       ]
@@ -1091,8 +1091,8 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 41,
-          "direction_requests": 4,
+          "search_impressions": 34,
+          "direction_requests": 0,
           "calls": 0
         },
         {
@@ -1199,8 +1199,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 806,
-          "direction_requests": 100,
+          "search_impressions": 833,
+          "direction_requests": 101,
           "calls": 0
         }
       ]
@@ -1211,8 +1211,8 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 29,
-          "direction_requests": 10,
+          "search_impressions": 20,
+          "direction_requests": 3,
           "calls": 0
         },
         {
@@ -1319,7 +1319,7 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 702,
+          "search_impressions": 714,
           "direction_requests": 48,
           "calls": 0
         }
@@ -1439,7 +1439,7 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1962,
+          "search_impressions": 2005,
           "direction_requests": 292,
           "calls": 21
         }
@@ -1564,8 +1564,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1542,
-          "direction_requests": 322,
+          "search_impressions": 1587,
+          "direction_requests": 330,
           "calls": 13
         }
       ]
@@ -1684,8 +1684,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2410,
-          "direction_requests": 197,
+          "search_impressions": 2481,
+          "direction_requests": 207,
           "calls": 10
         }
       ]
@@ -1804,8 +1804,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2035,
-          "direction_requests": 191,
+          "search_impressions": 2109,
+          "direction_requests": 193,
           "calls": 7
         }
       ]
@@ -1816,7 +1816,7 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 80,
+          "search_impressions": 67,
           "direction_requests": 5,
           "calls": 0
         },
@@ -1924,8 +1924,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1750,
-          "direction_requests": 59,
+          "search_impressions": 1790,
+          "direction_requests": 65,
           "calls": 15
         }
       ]
@@ -2044,8 +2044,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1890,
-          "direction_requests": 59,
+          "search_impressions": 1927,
+          "direction_requests": 60,
           "calls": 4
         }
       ]
@@ -2056,9 +2056,9 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 72,
-          "direction_requests": 18,
-          "calls": 1
+          "search_impressions": 48,
+          "direction_requests": 7,
+          "calls": 0
         },
         {
           "month": "2025-06",
@@ -2164,8 +2164,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1237,
-          "direction_requests": 142,
+          "search_impressions": 1265,
+          "direction_requests": 145,
           "calls": 5
         }
       ]
@@ -2176,7 +2176,7 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 70,
+          "search_impressions": 42,
           "direction_requests": 1,
           "calls": 0
         },
@@ -2284,7 +2284,7 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1222,
+          "search_impressions": 1250,
           "direction_requests": 67,
           "calls": 6
         }
@@ -2296,9 +2296,9 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 91,
-          "direction_requests": 15,
-          "calls": 6
+          "search_impressions": 64,
+          "direction_requests": 7,
+          "calls": 1
         },
         {
           "month": "2025-06",
@@ -2404,8 +2404,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 897,
-          "direction_requests": 197,
+          "search_impressions": 923,
+          "direction_requests": 200,
           "calls": 10
         }
       ]
@@ -2416,8 +2416,8 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 146,
-          "direction_requests": 22,
+          "search_impressions": 108,
+          "direction_requests": 19,
           "calls": 0
         },
         {
@@ -2524,8 +2524,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1655,
-          "direction_requests": 184,
+          "search_impressions": 1700,
+          "direction_requests": 194,
           "calls": 22
         }
       ]
@@ -2536,8 +2536,8 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 121,
-          "direction_requests": 20,
+          "search_impressions": 86,
+          "direction_requests": 16,
           "calls": 3
         },
         {
@@ -2644,8 +2644,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2185,
-          "direction_requests": 206,
+          "search_impressions": 2231,
+          "direction_requests": 219,
           "calls": 3
         }
       ]
@@ -2656,7 +2656,7 @@
       "monthly": [
         {
           "month": "2025-05",
-          "search_impressions": 76,
+          "search_impressions": 59,
           "direction_requests": 8,
           "calls": 0
         },
@@ -2764,8 +2764,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1376,
-          "direction_requests": 29,
+          "search_impressions": 1403,
+          "direction_requests": 32,
           "calls": 2
         }
       ]
@@ -2884,7 +2884,7 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2073,
+          "search_impressions": 2121,
           "direction_requests": 107,
           "calls": 8
         }
@@ -3004,8 +3004,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 307,
-          "direction_requests": 32,
+          "search_impressions": 312,
+          "direction_requests": 35,
           "calls": 1
         }
       ]
@@ -3124,8 +3124,8 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 598,
-          "direction_requests": 123,
+          "search_impressions": 610,
+          "direction_requests": 129,
           "calls": 1
         }
       ]
@@ -3244,7 +3244,7 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 26,
+          "search_impressions": 28,
           "direction_requests": 3,
           "calls": 3
         }
