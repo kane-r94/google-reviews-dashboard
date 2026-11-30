@@ -1,5 +1,5 @@
 {
-  "last_updated": "30 Nov 2026 08:45 UTC",
+  "last_updated": "30 Nov 2026 09:14 UTC",
   "properties": [
     {
       "name": "Student Cribs HQ",
@@ -24167,6 +24167,62 @@
           "text": "",
           "date": "7 Jul 2014",
           "raw_date": "2014-07-07T09:08:17.670Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        }
+      ]
+    },
+    {
+      "name": "Cardiff Main",
+      "region": "Region 4",
+      "reviews": [
+        {
+          "reviewer": "Amy G",
+          "stars": 5,
+          "text": "Maintenance team were really helpful. Gavin and gethin came quickly and sorted anything I have requested. Thanks both!",
+          "date": "28 Nov 2026",
+          "raw_date": "2026-11-28T20:16:25.691306Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Fleur Créteur",
+          "stars": 5,
+          "text": "Have had a great experience with Student Cribs Cardiff- super quick turnaround with viewings and great communication with the company! Shoutout Izzy who did our viewings who was so sweet! Would reccomend :)",
+          "date": "27 Nov 2026",
+          "raw_date": "2026-11-27T15:47:01.959700Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Ash Thomas",
+          "stars": 5,
+          "text": "Great new space, very impressed. Mial was super helpful and very accommodating",
+          "date": "27 Nov 2026",
+          "raw_date": "2026-11-27T11:46:04.906782Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Thomas Clarke",
+          "stars": 5,
+          "text": "",
+          "date": "27 Nov 2026",
+          "raw_date": "2026-11-27T11:23:20.675823Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Mial Scanlon",
+          "stars": 5,
+          "text": "",
+          "date": "27 Nov 2026",
+          "raw_date": "2026-11-27T07:25:41.137121Z",
           "has_reply": false,
           "reply_text": "",
           "reply_date": ""
