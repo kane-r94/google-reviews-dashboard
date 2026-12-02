@@ -1,10 +1,20 @@
 {
-  "last_updated": "30 Nov 2026 18:14 UTC",
+  "last_updated": "02 Dec 2026 01:03 UTC",
   "properties": [
     {
       "name": "Student Cribs HQ",
       "region": "HQ",
       "reviews": [
+        {
+          "reviewer": "Danielle Salter",
+          "stars": 5,
+          "text": "",
+          "date": "1 Dec 2026",
+          "raw_date": "2026-12-01T12:08:04.794903Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
         {
           "reviewer": "Lily Monery",
           "stars": 5,
@@ -10943,16 +10953,6 @@
       "name": "Byron Lofts",
       "region": "Region 1",
       "reviews": [
-        {
-          "reviewer": "Lily Robinson",
-          "stars": 5,
-          "text": "Really good and easy experience with student cribs",
-          "date": "28 Aug 2026",
-          "raw_date": "2026-08-28T11:12:30.527091Z",
-          "has_reply": false,
-          "reply_text": "",
-          "reply_date": ""
-        },
         {
           "reviewer": "Harry Cushing",
           "stars": 5,
