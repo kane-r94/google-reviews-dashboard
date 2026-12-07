@@ -1,8 +1,8 @@
 {
-  "last_updated": "30 Nov 2026 21:43 UTC",
+  "last_updated": "07 Dec 2026 10:31 UTC",
   "date_range": {
-    "start": "2025-05",
-    "end": "2026-11"
+    "start": "2025-06",
+    "end": "2026-12"
   },
   "properties": [
     {
@@ -10,16 +10,10 @@
       "region": "HQ",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 270,
-          "direction_requests": 8,
-          "calls": 3
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 2597,
-          "direction_requests": 78,
-          "calls": 75
+          "search_impressions": 2201,
+          "direction_requests": 73,
+          "calls": 68
         },
         {
           "month": "2025-07",
@@ -119,9 +113,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 6366,
-          "direction_requests": 55,
-          "calls": 31
+          "search_impressions": 6773,
+          "direction_requests": 56,
+          "calls": 36
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 661,
+          "direction_requests": 12,
+          "calls": 3
         }
       ]
     },
@@ -130,16 +130,10 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 191,
-          "direction_requests": 0,
-          "calls": 2
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 1748,
+          "search_impressions": 1542,
           "direction_requests": 0,
-          "calls": 41
+          "calls": 32
         },
         {
           "month": "2025-07",
@@ -239,9 +233,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 5461,
+          "search_impressions": 5723,
           "direction_requests": 0,
-          "calls": 44
+          "calls": 45
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 419,
+          "direction_requests": 0,
+          "calls": 1
         }
       ]
     },
@@ -250,15 +250,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 59,
-          "direction_requests": 12,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 455,
-          "direction_requests": 78,
+          "search_impressions": 418,
+          "direction_requests": 77,
           "calls": 1
         },
         {
@@ -359,8 +353,14 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 295,
-          "direction_requests": 154,
+          "search_impressions": 328,
+          "direction_requests": 164,
+          "calls": 0
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 42,
+          "direction_requests": 10,
           "calls": 0
         }
       ]
@@ -370,15 +370,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 19,
-          "direction_requests": 13,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 151,
-          "direction_requests": 79,
+          "search_impressions": 138,
+          "direction_requests": 71,
           "calls": 1
         },
         {
@@ -479,9 +473,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 584,
-          "direction_requests": 225,
+          "search_impressions": 632,
+          "direction_requests": 241,
           "calls": 3
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 56,
+          "direction_requests": 26,
+          "calls": 0
         }
       ]
     },
@@ -490,16 +490,10 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 107,
-          "direction_requests": 13,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 976,
-          "direction_requests": 146,
-          "calls": 4
+          "search_impressions": 862,
+          "direction_requests": 115,
+          "calls": 3
         },
         {
           "month": "2025-07",
@@ -599,9 +593,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 5245,
-          "direction_requests": 363,
-          "calls": 22
+          "search_impressions": 5541,
+          "direction_requests": 371,
+          "calls": 23
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 478,
+          "direction_requests": 42,
+          "calls": 3
         }
       ]
     },
@@ -610,15 +610,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 58,
-          "direction_requests": 21,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 497,
-          "direction_requests": 102,
+          "search_impressions": 424,
+          "direction_requests": 89,
           "calls": 0
         },
         {
@@ -719,9 +713,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 3072,
-          "direction_requests": 193,
+          "search_impressions": 3252,
+          "direction_requests": 211,
           "calls": 2
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 292,
+          "direction_requests": 18,
+          "calls": 1
         }
       ]
     },
@@ -730,15 +730,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 23,
-          "direction_requests": 0,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 192,
-          "direction_requests": 54,
+          "search_impressions": 171,
+          "direction_requests": 42,
           "calls": 0
         },
         {
@@ -839,9 +833,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 395,
-          "direction_requests": 85,
+          "search_impressions": 405,
+          "direction_requests": 102,
           "calls": 5
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 36,
+          "direction_requests": 4,
+          "calls": 0
         }
       ]
     },
@@ -850,15 +850,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 33,
-          "direction_requests": 7,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 178,
-          "direction_requests": 46,
+          "search_impressions": 153,
+          "direction_requests": 32,
           "calls": 0
         },
         {
@@ -959,8 +953,14 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 509,
-          "direction_requests": 92,
+          "search_impressions": 543,
+          "direction_requests": 102,
+          "calls": 0
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 40,
+          "direction_requests": 11,
           "calls": 0
         }
       ]
@@ -970,15 +970,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 13,
-          "direction_requests": 3,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 149,
-          "direction_requests": 74,
+          "search_impressions": 129,
+          "direction_requests": 68,
           "calls": 3
         },
         {
@@ -1079,9 +1073,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 414,
-          "direction_requests": 140,
+          "search_impressions": 440,
+          "direction_requests": 145,
           "calls": 1
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 47,
+          "direction_requests": 15,
+          "calls": 0
         }
       ]
     },
@@ -1090,15 +1090,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 34,
-          "direction_requests": 0,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 265,
-          "direction_requests": 56,
+          "search_impressions": 234,
+          "direction_requests": 54,
           "calls": 0
         },
         {
@@ -1199,8 +1193,14 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 833,
-          "direction_requests": 101,
+          "search_impressions": 867,
+          "direction_requests": 108,
+          "calls": 0
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 76,
+          "direction_requests": 19,
           "calls": 0
         }
       ]
@@ -1210,15 +1210,9 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 20,
-          "direction_requests": 3,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 223,
-          "direction_requests": 95,
+          "search_impressions": 194,
+          "direction_requests": 68,
           "calls": 0
         },
         {
@@ -1319,8 +1313,14 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 714,
+          "search_impressions": 747,
           "direction_requests": 48,
+          "calls": 0
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 56,
+          "direction_requests": 9,
           "calls": 0
         }
       ]
@@ -1330,16 +1330,10 @@
       "region": "Region 1",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 62,
-          "direction_requests": 28,
-          "calls": 1
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 644,
-          "direction_requests": 140,
-          "calls": 8
+          "search_impressions": 581,
+          "direction_requests": 127,
+          "calls": 6
         },
         {
           "month": "2025-07",
@@ -1439,9 +1433,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2005,
-          "direction_requests": 292,
+          "search_impressions": 2106,
+          "direction_requests": 316,
           "calls": 21
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 179,
+          "direction_requests": 52,
+          "calls": 3
         }
       ]
     },
@@ -1455,16 +1455,10 @@
       "region": "Region 2",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 101,
-          "direction_requests": 18,
-          "calls": 4
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 949,
-          "direction_requests": 276,
-          "calls": 32
+          "search_impressions": 810,
+          "direction_requests": 245,
+          "calls": 30
         },
         {
           "month": "2025-07",
@@ -1564,9 +1558,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1587,
-          "direction_requests": 330,
-          "calls": 13
+          "search_impressions": 1707,
+          "direction_requests": 345,
+          "calls": 14
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 289,
+          "direction_requests": 72,
+          "calls": 1
         }
       ]
     },
@@ -1575,16 +1575,10 @@
       "region": "Region 2",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 89,
-          "direction_requests": 24,
-          "calls": 4
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 938,
-          "direction_requests": 196,
-          "calls": 26
+          "search_impressions": 771,
+          "direction_requests": 162,
+          "calls": 21
         },
         {
           "month": "2025-07",
@@ -1684,9 +1678,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2481,
-          "direction_requests": 207,
-          "calls": 10
+          "search_impressions": 2668,
+          "direction_requests": 214,
+          "calls": 13
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 384,
+          "direction_requests": 28,
+          "calls": 1
         }
       ]
     },
@@ -1695,15 +1695,9 @@
       "region": "Region 2",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 76,
-          "direction_requests": 9,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 594,
-          "direction_requests": 83,
+          "search_impressions": 513,
+          "direction_requests": 80,
           "calls": 3
         },
         {
@@ -1804,9 +1798,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2109,
-          "direction_requests": 193,
+          "search_impressions": 2263,
+          "direction_requests": 200,
           "calls": 7
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 287,
+          "direction_requests": 29,
+          "calls": 0
         }
       ]
     },
@@ -1815,15 +1815,9 @@
       "region": "Region 2",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 67,
-          "direction_requests": 5,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 584,
-          "direction_requests": 37,
+          "search_impressions": 524,
+          "direction_requests": 35,
           "calls": 6
         },
         {
@@ -1924,9 +1918,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1790,
+          "search_impressions": 1912,
           "direction_requests": 65,
           "calls": 15
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 196,
+          "direction_requests": 10,
+          "calls": 0
         }
       ]
     },
@@ -1935,16 +1935,10 @@
       "region": "Region 2",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 78,
-          "direction_requests": 12,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 603,
-          "direction_requests": 63,
-          "calls": 6
+          "search_impressions": 505,
+          "direction_requests": 59,
+          "calls": 5
         },
         {
           "month": "2025-07",
@@ -2044,9 +2038,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1927,
-          "direction_requests": 60,
+          "search_impressions": 2040,
+          "direction_requests": 80,
           "calls": 4
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 196,
+          "direction_requests": 6,
+          "calls": 0
         }
       ]
     },
@@ -2055,15 +2055,9 @@
       "region": "Region 3",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 48,
-          "direction_requests": 7,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 463,
-          "direction_requests": 103,
+          "search_impressions": 411,
+          "direction_requests": 92,
           "calls": 6
         },
         {
@@ -2164,9 +2158,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1265,
-          "direction_requests": 145,
+          "search_impressions": 1333,
+          "direction_requests": 154,
           "calls": 5
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 133,
+          "direction_requests": 14,
+          "calls": 0
         }
       ]
     },
@@ -2175,15 +2175,9 @@
       "region": "Region 3",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 42,
-          "direction_requests": 1,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 505,
-          "direction_requests": 56,
+          "search_impressions": 434,
+          "direction_requests": 37,
           "calls": 6
         },
         {
@@ -2284,9 +2278,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1250,
-          "direction_requests": 67,
+          "search_impressions": 1333,
+          "direction_requests": 78,
           "calls": 6
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 155,
+          "direction_requests": 4,
+          "calls": 0
         }
       ]
     },
@@ -2295,15 +2295,9 @@
       "region": "Region 3",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 64,
-          "direction_requests": 7,
-          "calls": 1
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 645,
-          "direction_requests": 120,
+          "search_impressions": 582,
+          "direction_requests": 104,
           "calls": 11
         },
         {
@@ -2404,9 +2398,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 923,
-          "direction_requests": 200,
+          "search_impressions": 996,
+          "direction_requests": 218,
           "calls": 10
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 184,
+          "direction_requests": 23,
+          "calls": 1
         }
       ]
     },
@@ -2415,16 +2415,10 @@
       "region": "Region 3",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 108,
-          "direction_requests": 19,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 1323,
-          "direction_requests": 199,
-          "calls": 12
+          "search_impressions": 1201,
+          "direction_requests": 182,
+          "calls": 11
         },
         {
           "month": "2025-07",
@@ -2524,9 +2518,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1700,
-          "direction_requests": 194,
-          "calls": 22
+          "search_impressions": 1828,
+          "direction_requests": 217,
+          "calls": 25
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 250,
+          "direction_requests": 27,
+          "calls": 2
         }
       ]
     },
@@ -2535,15 +2535,9 @@
       "region": "Region 4",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 86,
-          "direction_requests": 16,
-          "calls": 3
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 712,
-          "direction_requests": 98,
+          "search_impressions": 613,
+          "direction_requests": 85,
           "calls": 6
         },
         {
@@ -2644,9 +2638,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2231,
-          "direction_requests": 219,
+          "search_impressions": 2338,
+          "direction_requests": 222,
           "calls": 3
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 193,
+          "direction_requests": 15,
+          "calls": 1
         }
       ]
     },
@@ -2655,15 +2655,9 @@
       "region": "Region 4",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 59,
-          "direction_requests": 8,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 292,
-          "direction_requests": 53,
+          "search_impressions": 223,
+          "direction_requests": 46,
           "calls": 0
         },
         {
@@ -2764,9 +2758,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 1403,
-          "direction_requests": 32,
-          "calls": 2
+          "search_impressions": 1454,
+          "direction_requests": 41,
+          "calls": 3
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 117,
+          "direction_requests": 3,
+          "calls": 0
         }
       ]
     },
@@ -2775,15 +2775,9 @@
       "region": "Region 4",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 67,
-          "direction_requests": 14,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 474,
-          "direction_requests": 112,
+          "search_impressions": 376,
+          "direction_requests": 86,
           "calls": 4
         },
         {
@@ -2884,9 +2878,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 2121,
-          "direction_requests": 107,
+          "search_impressions": 2211,
+          "direction_requests": 110,
           "calls": 8
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 184,
+          "direction_requests": 11,
+          "calls": 0
         }
       ]
     },
@@ -2895,16 +2895,10 @@
       "region": "Region 4",
       "monthly": [
         {
-          "month": "2025-05",
-          "search_impressions": 20,
-          "direction_requests": 11,
-          "calls": 0
-        },
-        {
           "month": "2025-06",
-          "search_impressions": 187,
-          "direction_requests": 26,
-          "calls": 2
+          "search_impressions": 165,
+          "direction_requests": 24,
+          "calls": 0
         },
         {
           "month": "2025-07",
@@ -3004,9 +2998,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 312,
-          "direction_requests": 35,
+          "search_impressions": 330,
+          "direction_requests": 43,
           "calls": 1
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 27,
+          "direction_requests": 8,
+          "calls": 0
         }
       ]
     },
@@ -3014,12 +3014,6 @@
       "name": "TW1X",
       "region": "Region 4",
       "monthly": [
-        {
-          "month": "2025-05",
-          "search_impressions": 0,
-          "direction_requests": 0,
-          "calls": 0
-        },
         {
           "month": "2025-06",
           "search_impressions": 0,
@@ -3124,9 +3118,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 610,
-          "direction_requests": 129,
+          "search_impressions": 654,
+          "direction_requests": 133,
           "calls": 1
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 58,
+          "direction_requests": 21,
+          "calls": 0
         }
       ]
     },
@@ -3134,12 +3134,6 @@
       "name": "Cardiff Main",
       "region": "Region 4",
       "monthly": [
-        {
-          "month": "2025-05",
-          "search_impressions": 0,
-          "direction_requests": 0,
-          "calls": 0
-        },
         {
           "month": "2025-06",
           "search_impressions": 0,
@@ -3244,9 +3238,15 @@
         },
         {
           "month": "2026-11",
-          "search_impressions": 28,
-          "direction_requests": 3,
+          "search_impressions": 41,
+          "direction_requests": 14,
           "calls": 3
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 56,
+          "direction_requests": 2,
+          "calls": 0
         }
       ]
     }
