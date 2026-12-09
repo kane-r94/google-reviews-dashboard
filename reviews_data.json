@@ -1,5 +1,5 @@
 {
-  "last_updated": "08 Dec 2026 17:35 UTC",
+  "last_updated": "09 Dec 2026 19:53 UTC",
   "properties": [
     {
       "name": "Student Cribs HQ",
@@ -8372,6 +8372,46 @@
       "region": "Region 1",
       "reviews": [
         {
+          "reviewer": "Jayden",
+          "stars": 5,
+          "text": "Steve H, very lovely, fixed all issues!",
+          "date": "9 Dec 2026",
+          "raw_date": "2026-12-09T14:02:16.787054Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "will",
+          "stars": 5,
+          "text": "Great service by Steve H was quick and thorough",
+          "date": "9 Dec 2026",
+          "raw_date": "2026-12-09T11:39:15.567784Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "joe monaghan",
+          "stars": 5,
+          "text": "Steve H 5/5 service",
+          "date": "21 Aug 2026",
+          "raw_date": "2026-08-21T13:31:02.636812Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "scarlett",
+          "stars": 5,
+          "text": "Steve H - fabulous work and very kind",
+          "date": "8 Dec 2026",
+          "raw_date": "2026-12-08T16:00:58.062701Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
           "reviewer": "Matthew Thomas",
           "stars": 5,
           "text": "Steve H attended today and repaired our wall and bathroom great👍",
@@ -8737,16 +8777,6 @@
           "text": "Steve H came to check my plumbing and washing machine , very thorough with the work and double checked everything as he was going and tested the machine after he sorted it and it’s all fixed now",
           "date": "27 Aug 2026",
           "raw_date": "2026-08-27T11:55:32.457604Z",
-          "has_reply": false,
-          "reply_text": "",
-          "reply_date": ""
-        },
-        {
-          "reviewer": "joe monaghan",
-          "stars": 5,
-          "text": "5/5 Stars – Incredible service from Wain!\nHuge shoutout to Wain from the maintenance team! He came into our flat and had everything fixed incredibly quickly and efficiently. On top of doing a fantastic job with the repairs, he was super friendly and took the time to give us great advice on how to report and handle any future issues if they come up. Really grateful for such a hassle-free and helpful experience—Wain is an absolute credit to Student Cribs!",
-          "date": "21 Aug 2026",
-          "raw_date": "2026-08-21T13:31:02.636812Z",
           "has_reply": false,
           "reply_text": "",
           "reply_date": ""
@@ -14760,6 +14790,36 @@
       "region": "Region 2",
       "reviews": [
         {
+          "reviewer": "Chikken Plays",
+          "stars": 5,
+          "text": "(Translated by Google) Mike H goooooood bloke\n\n(Original)\nMike H gooooooood bloke",
+          "date": "9 Dec 2026",
+          "raw_date": "2026-12-09T15:35:07.915515Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Andy Sharples",
+          "stars": 5,
+          "text": "Mike H came round a few times now and he has been amazing sorted out mould in both rooms. Fixed our carbon monoxide alarm and our heating problem.",
+          "date": "9 Dec 2026",
+          "raw_date": "2026-12-09T15:34:47.707915Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Isabella Fleming-Scott",
+          "stars": 5,
+          "text": "Sam was great thank you",
+          "date": "9 Dec 2026",
+          "raw_date": "2026-12-09T12:15:45.016809Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
           "reviewer": "Isabel Schofield",
           "stars": 5,
           "text": "Mike H came over to do a routine PAT test and went above and beyond and very kindly ended up fixing many small issues that i hadn't even bothered to report, we also had such an amazing chat, he gave very friendly and kind service! What a legend!",
@@ -16385,6 +16445,26 @@
       "name": "Waterside Village",
       "region": "Region 2",
       "reviews": [
+        {
+          "reviewer": "Adam Jefferson",
+          "stars": 5,
+          "text": "Maintenence is really efficient, kevin has handled all of our requests really well",
+          "date": "9 Dec 2026",
+          "raw_date": "2026-12-09T13:43:04.777576Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Barnaby Morgan",
+          "stars": 5,
+          "text": "",
+          "date": "9 Dec 2026",
+          "raw_date": "2026-12-09T12:00:24.166146Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
         {
           "reviewer": "Faustina Affum dwamena",
           "stars": 5,
@@ -21807,16 +21887,6 @@
           "text": "quality student houses with helpful staff",
           "date": "10 Dec 2025",
           "raw_date": "2025-12-10T15:17:39.775406Z",
-          "has_reply": false,
-          "reply_text": "",
-          "reply_date": ""
-        },
-        {
-          "reviewer": "A Google User",
-          "stars": 3,
-          "text": "Actual flat had nice facilities and layout, big damp issues though. Problems take ages to fix despite being advertised and round the clock.",
-          "date": "10 Dec 2025",
-          "raw_date": "2025-12-10T14:53:45.343864Z",
           "has_reply": false,
           "reply_text": "",
           "reply_date": ""
