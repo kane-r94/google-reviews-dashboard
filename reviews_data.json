@@ -1,5 +1,5 @@
 {
-  "last_updated": "09 Dec 2026 19:53 UTC",
+  "last_updated": "10 Dec 2026 14:28 UTC",
   "properties": [
     {
       "name": "Student Cribs HQ",
@@ -14790,6 +14790,26 @@
       "region": "Region 2",
       "reviews": [
         {
+          "reviewer": "Suav",
+          "stars": 5,
+          "text": "Mike came in for a maintenance check and was very helpful as he ordered some stuff for the flat and arranged to sort other things that weren’t part of the check",
+          "date": "10 Dec 2026",
+          "raw_date": "2026-12-10T12:32:33.055953Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "ben ogah",
+          "stars": 5,
+          "text": "Maintenance were super cool, problem solved almost instantly by Mike H",
+          "date": "10 Dec 2026",
+          "raw_date": "2026-12-10T11:18:50.277220Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
           "reviewer": "Chikken Plays",
           "stars": 5,
           "text": "(Translated by Google) Mike H goooooood bloke\n\n(Original)\nMike H gooooooood bloke",
@@ -16445,6 +16465,26 @@
       "name": "Waterside Village",
       "region": "Region 2",
       "reviews": [
+        {
+          "reviewer": "Morgan Jones",
+          "stars": 5,
+          "text": "",
+          "date": "10 Dec 2026",
+          "raw_date": "2026-12-10T12:57:37.145080Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
+          "reviewer": "Freddie Page",
+          "stars": 5,
+          "text": "",
+          "date": "10 Dec 2026",
+          "raw_date": "2026-12-10T12:56:48.571130Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
         {
           "reviewer": "Adam Jefferson",
           "stars": 5,
