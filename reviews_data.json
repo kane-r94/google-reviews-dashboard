@@ -1,5 +1,5 @@
 {
-  "last_updated": "11 Dec 2026 22:48 UTC",
+  "last_updated": "12 Dec 2026 21:29 UTC",
   "properties": [
     {
       "name": "Student Cribs HQ",
@@ -13714,6 +13714,16 @@
       "region": "Region 2",
       "reviews": [
         {
+          "reviewer": "Oliver Amos",
+          "stars": 5,
+          "text": "Had an issue with an electricity supplier that was no fault of student cribs, which left our flat without power for over 30 hours. The team were extremely helpful in getting me the required information to resolve the issue. Thomas, was especially helpful as he was available at all times when we needed him, even booking us alternative accommodation for the night, which was greatly appreciated. Very helpful all round.",
+          "date": "12 Dec 2026",
+          "raw_date": "2026-12-12T14:20:13.048187Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
+        {
           "reviewer": "beefedup",
           "stars": 5,
           "text": "Mike was absolutely brilliant. He helped replace my mattress. Work aside he was professional and funny too. Great guy",
@@ -21401,6 +21411,16 @@
       "name": "Shoe & Boot",
       "region": "Region 3",
       "reviews": [
+        {
+          "reviewer": "Marian Osun",
+          "stars": 4,
+          "text": "",
+          "date": "12 Dec 2026",
+          "raw_date": "2026-12-12T15:28:58.779803Z",
+          "has_reply": false,
+          "reply_text": "",
+          "reply_date": ""
+        },
         {
           "reviewer": "Adetilewa Wale-Ajayi",
           "stars": 5,
