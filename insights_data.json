@@ -1,5 +1,5 @@
 {
-  "last_updated": "14 Dec 2026 10:21 UTC",
+  "last_updated": "14 Dec 2026 10:24 UTC",
   "date_range": {
     "start": "2025-06",
     "end": "2026-12"
@@ -368,7 +368,122 @@
     {
       "name": "Byron Lofts",
       "region": "Region 1",
-      "monthly": []
+      "monthly": [
+        {
+          "month": "2025-06",
+          "search_impressions": 101,
+          "direction_requests": 60,
+          "calls": 1
+        },
+        {
+          "month": "2025-07",
+          "search_impressions": 217,
+          "direction_requests": 67,
+          "calls": 0
+        },
+        {
+          "month": "2025-08",
+          "search_impressions": 271,
+          "direction_requests": 106,
+          "calls": 0
+        },
+        {
+          "month": "2025-09",
+          "search_impressions": 381,
+          "direction_requests": 186,
+          "calls": 1
+        },
+        {
+          "month": "2025-10",
+          "search_impressions": 434,
+          "direction_requests": 198,
+          "calls": 5
+        },
+        {
+          "month": "2025-11",
+          "search_impressions": 476,
+          "direction_requests": 232,
+          "calls": 7
+        },
+        {
+          "month": "2025-12",
+          "search_impressions": 260,
+          "direction_requests": 144,
+          "calls": 1
+        },
+        {
+          "month": "2026-01",
+          "search_impressions": 224,
+          "direction_requests": 119,
+          "calls": 4
+        },
+        {
+          "month": "2026-02",
+          "search_impressions": 276,
+          "direction_requests": 141,
+          "calls": 1
+        },
+        {
+          "month": "2026-03",
+          "search_impressions": 313,
+          "direction_requests": 159,
+          "calls": 3
+        },
+        {
+          "month": "2026-04",
+          "search_impressions": 334,
+          "direction_requests": 159,
+          "calls": 2
+        },
+        {
+          "month": "2026-05",
+          "search_impressions": 204,
+          "direction_requests": 138,
+          "calls": 1
+        },
+        {
+          "month": "2026-06",
+          "search_impressions": 191,
+          "direction_requests": 93,
+          "calls": 2
+        },
+        {
+          "month": "2026-07",
+          "search_impressions": 224,
+          "direction_requests": 112,
+          "calls": 1
+        },
+        {
+          "month": "2026-08",
+          "search_impressions": 292,
+          "direction_requests": 87,
+          "calls": 3
+        },
+        {
+          "month": "2026-09",
+          "search_impressions": 359,
+          "direction_requests": 137,
+          "calls": 1
+        },
+        {
+          "month": "2026-10",
+          "search_impressions": 499,
+          "direction_requests": 176,
+          "calls": 2
+        },
+        {
+          "month": "2026-11",
+          "search_impressions": 632,
+          "direction_requests": 241,
+          "calls": 3
+        },
+        {
+          "month": "2026-12",
+          "search_impressions": 129,
+          "direction_requests": 48,
+          "calls": 0
+        }
+      ]
     },
     {
       "name": "Jesmond View",
