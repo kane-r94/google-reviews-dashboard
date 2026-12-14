@@ -194,23 +194,28 @@ def push_reviews_json(config: dict, json_content: str, last_updated: str):
     branch = config["github"]["branch"]
     file_path = "reviews_data.json"
 
-    try:
-        contents = repo.get_contents(file_path, ref=branch)
-        repo.update_file(
-            path=file_path,
-            message=f"chore: update review text ({last_updated})",
-            content=json_content,
-            sha=contents.sha,
-            branch=branch,
-        )
-    except Exception:
-        # File doesn't exist yet — create it
-        repo.create_file(
-            path=file_path,
-            message=f"chore: create review text data ({last_updated})",
-            content=json_content,
-            branch=branch,
-        )
+    for attempt in range(3):
+        try:
+            contents = repo.get_contents(file_path, ref=branch)
+            repo.update_file(
+                path=file_path,
+                message=f"chore: update review text ({last_updated})",
+                content=json_content,
+                sha=contents.sha,
+                branch=branch,
+            )
+            break
+        except Exception as e:
+            if "404" in str(e):
+                repo.create_file(
+                    path=file_path,
+                    message=f"chore: create review text data ({last_updated})",
+                    content=json_content,
+                    branch=branch,
+                )
+                break
+            if attempt == 2:
+                raise
 
     print(f"Pushed reviews_data.json to GitHub ({repo.full_name} / {branch})")
 
